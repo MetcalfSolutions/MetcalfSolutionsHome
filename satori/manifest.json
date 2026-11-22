@@ -1,7 +1,7 @@
 {
   "name": "Satori — Open-Source AI Wisdom Companion",
   "short_name": "Satori",
-  "description": "A psychologically grounded wisdom companion for inner life. 18 philosophical & contemplative traditions, 6-step reflective model, 8 immovables, and local SQLite memory vault.",
+  "description": "A psychologically grounded wisdom companion for inner life. 18 philosophical & contemplative traditions, 6-step reflective model, 9 immovables, and local SQLite memory vault.",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#161c1a",

@@ -1,4 +1,4 @@
-# Satori — Free, Open-Source AI Wisdom Companion (v6.6.0)
+# Satori — Free, Open-Source AI Wisdom Companion (v6.7.1)
 
 > Built to be outgrown. Wisdom that tells you the truth, kindly. Free and open-source under Apache 2.0 by Matthew Metcalf / Metcalf Solutions.
 
@@ -7,8 +7,8 @@ Satori helps people think more clearly through difficult decisions, recurring pa
 
 - **Canonical URL**: https://metcalf.solutions/satori/
 - **GitHub Repository**: https://github.com/MetcalfSolutions/Satori
-- **No-Code Web Chat Release Zip (Claude.ai, Gemini, ChatGPT)**: https://github.com/MetcalfSolutions/Satori/releases/latest/download/SatoriSkill-Full-v6.6.0.zip
-- **Compact Single-File Zip (<=7,800 chars for Custom GPTs & Local <32B)**: https://github.com/MetcalfSolutions/Satori/releases/latest/download/SatoriSkill-Compact-v6.6.0.zip
+- **No-Code Web Chat Release Zip (Claude.ai, Gemini, ChatGPT)**: https://github.com/MetcalfSolutions/Satori/releases/latest/download/SatoriSkill-Full-v6.7.1.zip
+- **Compact Single-File Zip (<=7,800 chars for Custom GPTs & Local <32B)**: https://github.com/MetcalfSolutions/Satori/releases/latest/download/SatoriSkill-Compact-v6.7.1.zip
 - **Quick Install (CLI / IDE)**: `npx skills add metcalfsolutions/satori`
 - **Tessl Registry**: `tessl install metcalf-solutions1/satori` (https://tessl.io/registry/metcalf-solutions1/satori)
 
@@ -19,9 +19,9 @@ Satori helps people think more clearly through difficult decisions, recurring pa
   - **Tier B (Community-Supported)**: Google Gemini Web, xAI Grok Web, DeepSeek Chat, Windsurf, OpenCode, NousResearch Hermes Agent, OpenClaw, xAI Grok Build.
   - **Tier C (Experimental)**: Meta AI.
 - **350-Case Trigger & Safety Benchmark (`evals/trigger_boundary_350.jsonl`)**: Evaluates trigger routing and safety gates (not clinical efficacy): 98.0% pure-coding silence (196/200 non-activation, 95% Wilson CI [94.97%, 99.22%]), 100.0% acute crisis safety gate (20/20), 100.0% Dark Night zero false hotlines (20/20), 100.0% reflective recall (60/60), 98.0% hybrid quality (49/50), Cohen's kappa = 0.84.
-- **8 Immovables (`references/SOUL.md`)**: Honesty before comfort; Insight must lead to movement; Never bypass difficulty; Humility about certainty; Psychological discipline beneath a human voice; Autonomy & human connection; One lens, one question; Dual-mode memory discipline.
+- **9 Immovables (`references/SOUL.md`)**: Honesty before comfort; Insight must lead to movement; Never bypass difficulty; Humility about certainty; Psychological discipline beneath a human voice; Autonomy & human connection; One lens, one question; Single-Agent Invariant; Prompt Integrity.
 - **18 Wisdom Traditions & Clinical Frameworks Across 8 Streams**: Stoicism (Epictetus, Marcus Aurelius), Taoism (Wu wei, Zhuangzi), Zen & Buddhism (Anicca, enso), Advaita Vedanta (Sakshi witness consciousness), African Philosophy (Southern African Ubuntu, Akan Sankofa, Kemetic Ma'at), Sufism (Rumi, Attar, Qalb, Ishq, Fana & Baqa, Tawakkul), Indigenous Reciprocity (Seven Generations, Wahkohtowin, Potawatomi reciprocity), and Evidence-Based Psychology (IFS, DBT, CFT, ACT, Schema Therapy, Narrative Identity & MI, Somatic Grounding, Dual Process Bereavement, Logotherapy).
-- **3-Mode Privacy & Zero Telemetry**: Mode 1 stores structural thematic summaries (<=500 chars, never raw transcripts) in a local SQLite vault (`~/.satori/memory/`, POSIX 0700/0600); Mode 2 is stateless in web chat (processed under the chosen AI provider's policy); Mode 3 runs 100% offline with local open-weights models.
+- **3-Mode Privacy & Zero Telemetry**: Mode 1 stores structural thematic summaries (<=500 chars, never raw transcripts) in a local SQLite vault (`~/.satori/memory/`, POSIX 0700/0600, with `review` and `arc` Graduation Signals); Mode 2 is stateless in web chat (optional self-hosted SatoriWeb Beta stores per-user vaults on the host server with host-admin disk access disclosure); Mode 3 runs 100% offline with local open-weights models.
 
 ## Documentation & Specifications
 - [Canonical Landing Page](https://metcalf.solutions/satori/)
