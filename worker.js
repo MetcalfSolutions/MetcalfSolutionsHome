@@ -52,7 +52,7 @@ export default {
     if (targetPath === "/satori/llms.txt") {
       headers.set(
         "Link",
-        '</.well-known/api-catalog>; rel="api-catalog", </.well-known/agent-skills/index.json>; rel="agent-skills", </satori/llms.txt>; rel="service-doc", </satori/sitemap.xml>; rel="describedby"'
+        '</.well-known/api-catalog>; rel="api-catalog", </.well-known/agent-skills/index.json>; rel="agent-skills", </satori/llms.txt>; rel="service-doc", </satori/sitemap.xml>; rel="describedby", <https://www.apache.org/licenses/LICENSE-2.0>; rel="license", </satori/>; rel="alternate"; type="text/markdown"'
       );
     } else {
       headers.set(
