@@ -46,14 +46,14 @@
       "name": "Crisis Directory",
       "short_name": "Crisis Support",
       "description": "24/7 Verified primary-source emergency helplines",
-      "url": "./#safety-crisis",
+      "url": "./#safety",
       "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }]
     },
     {
-      "name": "Five People Satori Was Built For",
-      "short_name": "Personas",
-      "description": "See who Satori helps across web chat and CLI",
-      "url": "./#for-you",
+      "name": "Worked Conversations",
+      "short_name": "Conversations",
+      "description": "See worked reflective, code, and 3:00 AM turns",
+      "url": "./#conversations",
       "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }]
     }
   ]

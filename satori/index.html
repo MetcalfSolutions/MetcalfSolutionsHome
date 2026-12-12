@@ -9,6 +9,7 @@
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#ffffff">
 <link rel="canonical" href="https://metcalf.solutions/satori/">
+<link rel="me" href="https://github.com/MetcalfSolutions/Satori">
 <link rel="sitemap" type="application/xml" title="Sitemap" href="sitemap.xml">
 <link rel="alternate" type="text/plain" title="LLMs.txt" href="llms.txt">
 <link rel="manifest" href="manifest.json">
@@ -33,21 +34,125 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "@id": "https://metcalf.solutions/satori/#software",
-  "name": "Satori",
-  "alternateName": "Satori 悟り",
-  "applicationCategory": "DeveloperApplication",
-  "operatingSystem": "macOS, Linux, Windows, Web",
-  "softwareVersion": "6.8.0",
-  "license": "https://www.apache.org/licenses/LICENSE-2.0",
-  "url": "https://metcalf.solutions/satori/",
-  "downloadUrl": "https://github.com/MetcalfSolutions/Satori/releases/latest/download/SatoriSkill-Full-v6.8.0.zip",
-  "codeRepository": "https://github.com/MetcalfSolutions/Satori",
-  "image": "https://metcalf.solutions/satori/assets/og-image.png",
-  "description": "Free, open-source AI wisdom companion combining 18 philosophical and psychological traditions (including plain CBT) with 98.0% pure-coding silence and a local SQLite memory vault.",
-  "author": { "@type": "Person", "name": "Matthew Metcalf", "url": "https://metcalf.solutions/" },
-  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://metcalf.solutions/#organization",
+      "name": "Metcalf Solutions",
+      "url": "https://metcalf.solutions/",
+      "sameAs": [
+        "https://github.com/MetcalfSolutions"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://metcalf.solutions/satori/#webpage",
+      "url": "https://metcalf.solutions/satori/",
+      "name": "Satori: AI wisdom companion for reflection and coding terminals",
+      "description": "Satori v6.8.0 brings 18 philosophical and psychological traditions to Claude, ChatGPT, Gemini, and 10 CLI agents with 98.0% pure-code silence and a local SQLite vault.",
+      "inLanguage": "en",
+      "dateModified": "2026-12-11",
+      "isPartOf": {
+        "@id": "https://metcalf.solutions/#website"
+      },
+      "about": {
+        "@id": "https://metcalf.solutions/satori/#software"
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://metcalf.solutions/satori/share.jpg",
+        "width": 1200,
+        "height": 630
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://metcalf.solutions/satori/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Metcalf Solutions",
+          "item": "https://metcalf.solutions/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Satori",
+          "item": "https://metcalf.solutions/satori/"
+        }
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://metcalf.solutions/satori/#software",
+      "name": "Satori",
+      "alternateName": "Satori 悟り",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "macOS, Linux, Windows, Web",
+      "softwareVersion": "6.8.0",
+      "isAccessibleForFree": true,
+      "license": "https://www.apache.org/licenses/LICENSE-2.0",
+      "url": "https://metcalf.solutions/satori/",
+      "downloadUrl": "https://github.com/MetcalfSolutions/Satori/releases/latest/download/SatoriSkill-Full-v6.8.0.zip",
+      "codeRepository": "https://github.com/MetcalfSolutions/Satori",
+      "releaseNotes": "https://github.com/MetcalfSolutions/Satori/blob/main/CHANGELOG.md",
+      "sameAs": [
+        "https://github.com/MetcalfSolutions/Satori",
+        "https://tessl.io/registry/metcalf-solutions1/satori"
+      ],
+      "image": "https://metcalf.solutions/satori/share.jpg",
+      "description": "Free, open-source AI wisdom companion combining 18 philosophical and psychological traditions (including plain CBT) with 98.0% pure-coding silence and a local SQLite memory vault.",
+      "featureList": [
+        "18 philosophical and psychological traditions including plain CBT, Stoicism, IFS, ACT, and Zen",
+        "98.0% non-activation on pure coding tasks across a 350-case open-source benchmark",
+        "100% local SQLite memory vault (~/.satori/memory/) with zero cloud telemetry",
+        "Three-tier crisis safety gate with 24/7 regional helpline handoffs",
+        "Works across Claude, ChatGPT, Gemini, and 10 CLI/IDE coding terminals"
+      ],
+      "author": { "@type": "Person", "name": "Matthew Metcalf", "url": "https://metcalf.solutions/" },
+      "publisher": { "@id": "https://metcalf.solutions/#organization" },
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://metcalf.solutions/satori/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does Satori replace therapy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Satori serves adults 18+ alongside therapy and never diagnoses. Acute crisis prompts lock tools and show 24/7 helplines."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Satori include plain CBT?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Satori v6.8.0 includes plain CBT (Aaron T. Beck) in its 18-tradition clinical domain, while excluding TEAM-CBT."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where does conversation memory live?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "CLI themes (<=500 chars) stay in local SQLite at ~/.satori/memory/ with zero telemetry. Web chat is stateless."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does Satori cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Free under Apache 2.0. Gemini Skills, compact/SKILL.md, and Ollama are free; some web hosts require paid plans for zips."
+          }
+        }
+      ]
+    }
+  ]
 }
 </script>
 

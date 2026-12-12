@@ -30,9 +30,8 @@ Satori helps people think more clearly through difficult decisions, recurring pa
 
 ## Documentation & Specifications
 - [Canonical Landing Page](https://metcalf.solutions/satori/)
-- [Photo Edition Preview](https://metcalf.solutions/satori/preview-photo.html)
-- [Design System](https://metcalf.solutions/satori/DESIGN.md)
-- [WCAG 2.1/2.2 AA & AAA Audit Report](https://metcalf.solutions/satori/WCAG-AUDIT.md)
+- [Agent Skills Index (RFC v0.2.0)](https://metcalf.solutions/.well-known/agent-skills/index.json)
+- [Canonical SKILL.md](https://metcalf.solutions/.well-known/agent-skills/satori/SKILL.md)
 - [Web App Manifest](https://metcalf.solutions/satori/manifest.json)
 - [Satori Sitemap](https://metcalf.solutions/satori/sitemap.xml)
 - [Robots Policy](https://metcalf.solutions/robots.txt)
