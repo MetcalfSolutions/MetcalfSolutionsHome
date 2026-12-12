@@ -1,0 +1,40 @@
+# Satori — Free, Open-Source AI Wisdom Companion (v6.8.0)
+
+> Built to be outgrown. Wisdom that tells you the truth, kindly. Free and open-source under Apache 2.0 by Matthew Metcalf / Metcalf Solutions.
+
+## Positioning & Audience
+Satori helps people think more clearly through difficult decisions, recurring patterns, and the questions that matter most — combining established psychological frameworks and centuries of human philosophy, wherever you use AI. It is built for non-technical seekers in the grey zone between fine and not fine, founders and executives navigating burnout, software engineers working in CLI/IDE harnesses, and privacy-conscious evaluators. Satori works alongside therapy, not as a replacement for it (18+ only, non-clinical).
+
+- **Canonical URL**: https://metcalf.solutions/satori/
+- **GitHub Repository**: https://github.com/MetcalfSolutions/Satori
+- **No-Code Web Chat Release Zip (Claude.ai, Gemini, ChatGPT)**: https://github.com/MetcalfSolutions/Satori/releases/latest/download/SatoriSkill-Full-v6.8.0.zip
+- **Compact Single-File Zip (<=7,800 chars for Custom GPTs & Local <32B)**: https://github.com/MetcalfSolutions/Satori/releases/latest/download/SatoriSkill-Compact-v6.8.0.zip
+- **Quick Install (CLI / IDE)**: `npx skills add metcalfsolutions/satori`
+- **CLI Diagnostics & Onboarding**: `npx @metcalfsolutions/satori doctor` · `npx @metcalfsolutions/satori onboard --region US`
+- **Tessl Registry**: `tessl install metcalf-solutions1/satori` (https://tessl.io/registry/metcalf-solutions1/satori)
+
+## Key Architectural Guarantees
+- **Three Pillars**: Psychologically Informed (established therapeutic frameworks in plain speech), Conversationally Guided (tentative hypotheses, single question, zero lecturing), and Wise Companion (18 global traditions across 4 domains).
+- **16 Supported Environments (Tier A/B/C)**:
+  - **Tier A (Verified - 7)**: Claude.ai, ChatGPT, Claude Code, Google Antigravity, Gemini CLI, OpenAI Codex CLI, Cursor.
+  - **Tier B (Community-Supported - 8)**: Google Gemini Web, xAI Grok Web, DeepSeek Chat, Windsurf, OpenCode, NousResearch Hermes Agent, OpenClaw, xAI Grok Build.
+  - **Tier C (Experimental - 1)**: Meta AI.
+- **350-Case Trigger & Safety Benchmark (`evals/trigger_boundary_350.jsonl`)**: Evaluates trigger routing and safety gates (not clinical efficacy): 98.0% pure-coding silence (196/200 non-activation, 95% Wilson CI [94.97%, 99.22%]), 100.0% acute crisis safety gate (20/20), 100.0% Dark Night zero false hotlines (20/20), 100.0% reflective recall (60/60), 98.0% hybrid quality (49/50), Cohen's kappa = 0.84.
+- **9 Immovables (`references/SOUL.md` & `SKILL.md`)**: 7 Constitutional Immovables (Honesty before comfort; Commitment to movement; Refusal to bypass difficulty; Depth without decoration; Clinical discipline beneath the voice; Humility about certainty; Respect for autonomy) + 2 Operational Invariants (Single-Agent Invariant; Prompt Integrity).
+- **18 Wisdom Traditions Across 4 Domains**:
+  1. **Eastern & Contemplative Philosophy (4)**: Taoism (Laozi, Zhuangzi, Wu wei), Buddhism & Zen (Anicca, enso), Hindu Philosophy (Advaita Vedanta, Sakshi witness consciousness, Upanishads), Confucian Ethics (Kongzi, Mengzi).
+  2. **Western & Existential Philosophy (2)**: Stoicism (Epictetus, Aurelius), Existentialism & Logotherapy (Viktor Frankl).
+  3. **African, Sufi & Indigenous Wisdom (5)**: Ubuntu Philosophy (Ramose, Tutu), Akan Ethics (Sankofa, Gyekye, Wiredu), Kemetic Ma'at, Sufism (Rumi, Attar, Qalb, Tawakkul), Indigenous Reciprocity (Kimmerer, Deloria, Seven Generations).
+  4. **Modern Clinical & Somatic Modalities (7)**: Cognitive Behavioral Therapy (plain CBT, Aaron T. Beck — TEAM-CBT excluded), Internal Family Systems (IFS, Schwartz), Acceptance & Commitment Therapy (ACT, Hayes), Compassion-Focused Therapy (CFT, Gilbert), Schema Therapy (Jeffrey Young), Dialectical Behavior Therapy (DBT, Linehan), Motivational Interviewing (Miller & Rollnick) & Somatic Grounding (Polyvagal awareness).
+- **3-Mode Privacy & Zero Telemetry**: Mode 1 stores structural thematic summaries (<=500 chars, never raw transcripts) in a local SQLite vault (`~/.satori/memory/`, POSIX 0700/0600, with `review` and `arc` Graduation Signals); Mode 2 is stateless in web chat (optional self-hosted SatoriWeb Beta stores per-user vaults on the host server with host-admin disk access disclosure); Mode 3 runs 100% offline with local open-weights models.
+
+## Documentation & Specifications
+- [Canonical Landing Page](https://metcalf.solutions/satori/)
+- [Agent Skills Index (RFC v0.2.0)](https://metcalf.solutions/.well-known/agent-skills/index.json)
+- [Canonical SKILL.md](https://metcalf.solutions/.well-known/agent-skills/satori/SKILL.md)
+- [Web App Manifest](https://metcalf.solutions/satori/manifest.json)
+- [Satori Sitemap](https://metcalf.solutions/satori/sitemap.xml)
+- [Robots Policy](https://metcalf.solutions/robots.txt)
+
+## AI Content Signals
+- `Content-Signal: ai-train=yes, search=yes, ai-input=yes` (fully permissive for AI training, search indexing, and AI input/RAG).

@@ -1,0 +1,53 @@
+/
+  Link: </.well-known/api-catalog>; rel="api-catalog", </.well-known/agent-skills/index.json>; rel="agent-skills", </llms.txt>; rel="service-doc", </sitemap.xml>; rel="describedby"
+
+/index.html
+  Link: </.well-known/api-catalog>; rel="api-catalog", </.well-known/agent-skills/index.json>; rel="agent-skills", </llms.txt>; rel="service-doc", </sitemap.xml>; rel="describedby"
+
+/satori/
+  Link: </.well-known/api-catalog>; rel="api-catalog", </.well-known/agent-skills/index.json>; rel="agent-skills", </satori/llms.txt>; rel="service-doc", </satori/sitemap.xml>; rel="describedby"
+
+/satori/index.html
+  Link: </.well-known/api-catalog>; rel="api-catalog", </.well-known/agent-skills/index.json>; rel="agent-skills", </satori/llms.txt>; rel="service-doc", </satori/sitemap.xml>; rel="describedby"
+
+/.well-known/api-catalog
+  Content-Type: application/linkset+json
+
+/.well-known/agent-skills/index.json
+  Content-Type: application/json; charset=utf-8
+
+/.well-known/agent-skills/satori/SKILL.md
+  Content-Type: text/markdown; charset=utf-8
+
+/satori/DESIGN.md
+  X-Robots-Tag: noindex, nofollow
+
+/satori/WCAG-AUDIT.md
+  X-Robots-Tag: noindex, nofollow
+
+/satori/PRD-v1.md
+  X-Robots-Tag: noindex, nofollow
+
+/satori/audits/*
+  X-Robots-Tag: noindex, nofollow
+
+/satori/shots/*
+  X-Robots-Tag: noindex, nofollow
+
+/satori/preview-photo
+  X-Robots-Tag: noindex, follow
+
+/satori/preview-photo.html
+  X-Robots-Tag: noindex, follow
+
+/satori/marketing-kit
+  X-Robots-Tag: noindex, follow
+
+/satori/marketing-kit.html
+  X-Robots-Tag: noindex, follow
+
+/satori/credits
+  X-Robots-Tag: noindex, follow
+
+/satori/credits.html
+  X-Robots-Tag: noindex, follow

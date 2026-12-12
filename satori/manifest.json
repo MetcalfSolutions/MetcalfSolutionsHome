@@ -1,0 +1,60 @@
+{
+  "name": "Satori — Open-Source AI Wisdom Companion",
+  "short_name": "Satori",
+  "description": "A psychologically grounded wisdom companion for inner life. 18 philosophical & contemplative traditions, 6-step reflective model, 9 immovables, and local SQLite memory vault.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ffffff",
+  "orientation": "portrait-primary",
+  "scope": "./",
+  "lang": "en",
+  "categories": [
+    "lifestyle",
+    "productivity",
+    "utilities",
+    "developer tools"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Quick Install",
+      "short_name": "Install",
+      "description": "Install across 16 CLI, IDE, and Web environments",
+      "url": "./#install",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Crisis Directory",
+      "short_name": "Crisis Support",
+      "description": "24/7 Verified primary-source emergency helplines",
+      "url": "./#safety",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Worked Conversations",
+      "short_name": "Conversations",
+      "description": "See worked reflective, code, and 3:00 AM turns",
+      "url": "./#conversations",
+      "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}

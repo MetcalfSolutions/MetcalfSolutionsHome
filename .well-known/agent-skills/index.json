@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "satori",
+      "type": "skill-md",
+      "description": "Free, open-source AI wisdom companion (v6.8.0, Apache 2.0) combining 18 philosophical and psychological traditions (including plain CBT) with 98.0% pure-coding silence and a local SQLite memory vault.",
+      "url": "/.well-known/agent-skills/satori/SKILL.md",
+      "digest": "sha256:a4d20adc0d8cdc16093a8bccbc565920cd17d1d2fb5202fcac30e328e1c63ef9"
+    }
+  ]
+}

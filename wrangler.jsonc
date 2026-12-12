@@ -11,4 +11,12 @@
   "compatibility_flags": [
     "nodejs_compat"
   ]
+  "name": "metcalfsolutionshome",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "run_worker_first": ["/", "/index.html", "/satori", "/satori/", "/satori/index.html"]
+  }
 }
