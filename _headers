@@ -1,14 +1,14 @@
 /
-  Link: </.well-known/api-catalog>; rel="api-catalog", </llms.txt>; rel="describedby", </sitemap.xml>; rel="service-doc"
+  Link: </.well-known/api-catalog>; rel="api-catalog", </llms.txt>; rel="service-doc", </sitemap.xml>; rel="describedby"
 
 /index.html
-  Link: </.well-known/api-catalog>; rel="api-catalog", </llms.txt>; rel="describedby", </sitemap.xml>; rel="service-doc"
+  Link: </.well-known/api-catalog>; rel="api-catalog", </llms.txt>; rel="service-doc", </sitemap.xml>; rel="describedby"
 
 /satori/
-  Link: </.well-known/api-catalog>; rel="api-catalog", </satori/llms.txt>; rel="describedby", </satori/sitemap.xml>; rel="service-doc"
+  Link: </.well-known/api-catalog>; rel="api-catalog", </satori/llms.txt>; rel="service-doc", </satori/sitemap.xml>; rel="describedby"
 
 /satori/index.html
-  Link: </.well-known/api-catalog>; rel="api-catalog", </satori/llms.txt>; rel="describedby", </satori/sitemap.xml>; rel="service-doc"
+  Link: </.well-known/api-catalog>; rel="api-catalog", </satori/llms.txt>; rel="service-doc", </satori/sitemap.xml>; rel="describedby"
 
 /.well-known/api-catalog
   Content-Type: application/linkset+json
