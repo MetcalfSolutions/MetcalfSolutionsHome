@@ -5,10 +5,10 @@
   Link: </.well-known/api-catalog>; rel="api-catalog", </.well-known/agent-skills/index.json>; rel="agent-skills", </llms.txt>; rel="service-doc", </sitemap.xml>; rel="describedby"
 
 /satori/
-  Link: </.well-known/api-catalog>; rel="api-catalog", </.well-known/agent-skills/index.json>; rel="agent-skills", </satori/llms.txt>; rel="service-doc", </satori/sitemap.xml>; rel="describedby"
+  Link: </.well-known/api-catalog>; rel="api-catalog", </.well-known/agent-skills/index.json>; rel="agent-skills", </satori/llms.txt>; rel="service-doc", </satori/sitemap.xml>; rel="describedby", <https://www.apache.org/licenses/LICENSE-2.0>; rel="license", </satori/>; rel="alternate"; type="text/markdown"
 
 /satori/index.html
-  Link: </.well-known/api-catalog>; rel="api-catalog", </.well-known/agent-skills/index.json>; rel="agent-skills", </satori/llms.txt>; rel="service-doc", </satori/sitemap.xml>; rel="describedby"
+  Link: </.well-known/api-catalog>; rel="api-catalog", </.well-known/agent-skills/index.json>; rel="agent-skills", </satori/llms.txt>; rel="service-doc", </satori/sitemap.xml>; rel="describedby", <https://www.apache.org/licenses/LICENSE-2.0>; rel="license", </satori/>; rel="alternate"; type="text/markdown"
 
 /.well-known/api-catalog
   Content-Type: application/linkset+json
