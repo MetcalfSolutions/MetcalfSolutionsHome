@@ -30,6 +30,7 @@ Satori helps people think more clearly through difficult decisions, recurring pa
 
 ## Documentation & Specifications
 - [Canonical Landing Page](https://metcalf.solutions/satori/)
+- [Conversation Examples (31 Simulated Dialogues)](https://github.com/MetcalfSolutions/Satori/blob/main/docs/examples.md): Unscripted simulated evaluation transcripts (fictional personas only, no real user data or PII) demonstrating five flagship differentiators: radical honesty about AI limits, anti-authority pushback, verified off-the-record privacy, built-to-be-outgrown graduation, and unblended Stoic vs. Soto Zen traditions (plus plainspoken 988 safety calibration).
 - [Agent Skills Index (RFC v0.2.0)](https://metcalf.solutions/.well-known/agent-skills/index.json)
 - [Canonical SKILL.md](https://metcalf.solutions/.well-known/agent-skills/satori/SKILL.md)
 - [Web App Manifest](https://metcalf.solutions/satori/manifest.json)
