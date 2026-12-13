@@ -157,7 +157,7 @@
           "name": "Does Satori remember what I tell it?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Only structural summaries under 500 characters in your local vault, never raw transcripts. Off-the-record disclosures are honored with zero retention and verifiable on request, and your memory always outranks Satori's notes."
+            "text": "Only structural themes under 500 chars locally, never raw transcripts. Off-the-record stays off."
           }
         },
         {
@@ -165,7 +165,7 @@
           "name": "Will it try to keep me coming back?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "No. Satori is built to be outgrown, with zero retention hooks or streak pressure. When you need it less, it celebrates your autonomy and leaves the door open from your side."
+            "text": "No. Satori is built to be outgrown, with zero retention hooks or streak pressure."
           }
         }
       ]
@@ -290,22 +290,30 @@
   #conversations .tab-copy-stack { min-height: 112px; }
   @media (max-width: 1023px) { #conversations .tab-copy-stack { min-height: 0; } }
 
-  /* Simulated conversation excerpt cards (native to palette & soft-radius system) */
-  .excerpt-wrap { margin-top: var(--s-6); }
-  .excerpt-disclaimer { margin: 0 0 var(--s-3); font-size: 13px; color: var(--p-muted); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s-3); }
-  .excerpt-card { padding: 20px 22px; border-radius: var(--r-md); background: var(--p-surface); color: var(--p-ink); border: 1px solid color-mix(in oklab, var(--p-ink) 10%, transparent); border-left: 3px solid #165c36; display: flex; flex-direction: column; gap: 10px; }
-  .ground-surface .excerpt-card { background: var(--p-bg); }
-  .closing .excerpt-card { max-width: 680px; margin: 0 auto var(--s-6); text-align: left; background: var(--p-inv-surface); color: var(--p-inv-ink); border-color: color-mix(in oklab, var(--p-inv-ink) 14%, transparent); border-left-color: var(--p-inv-accent); }
-  .closing .excerpt-card__ctx { color: var(--p-inv-muted); }
-  .closing .excerpt-card__quote { color: var(--p-inv-ink); }
-  .closing .excerpt-card .d-chip { background: color-mix(in oklab, var(--p-inv-accent) 18%, transparent); color: var(--p-inv-accent); }
-  .closing .excerpt-card .link { color: var(--p-inv-accent); }
-  .excerpt-card__meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 10px; }
-  .excerpt-card__ctx { font-size: 13px; line-height: 1.4; color: var(--p-muted); }
-  .excerpt-card__quote { margin: 0; font-size: 16px; line-height: 1.5; font-weight: 500; color: var(--p-ink); }
-  .excerpt-card__foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s-3); font-size: 14px; }
+  /* Simulated conversation excerpts section (1H native 3x2 grid, high contrast) */
+  #examples .ex-grid { margin-top: var(--s-5); row-gap: var(--s-4); }
+  .ex-card { padding: 18px 20px; border-radius: var(--r-md); background: var(--p-bg); color: var(--p-ink); border: 1px solid color-mix(in oklab, var(--p-ink) 12%, transparent); display: flex; flex-direction: column; justify-content: space-between; gap: 10px; }
+  .ex-card__top { display: flex; flex-direction: column; gap: 8px; }
+  .ex-card__meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
+  .ex-card__ico { width: 16px; height: 16px; flex: none; color: #165c36; }
+  .ex-card__ctx { margin: 0; font-size: 13px; line-height: 1.4; color: var(--p-ink); }
+  .ex-card__quote { margin: 0; font-size: 16px; line-height: 1.45; font-weight: 500; color: var(--p-ink); }
+  .ex-card__foot { font-size: 14px; }
+  #faq .faq { gap: var(--s-3); }
+  #faq .faq__item { padding-top: var(--s-3); }
+  #faq .faq__item:first-child { padding-top: 0; }
+  #faq .faq__item p { margin-top: 4px; font-size: 16px; line-height: 1.4; }
   .tel-link { color: inherit; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: color-mix(in oklab, currentColor 35%, transparent); }
   .tel-link:hover { text-decoration-color: currentColor; }
+  @media (max-width: 639px) {
+    #examples .ex-grid { margin-top: var(--s-4); row-gap: 12px; }
+    .ex-card { padding: 14px 16px; gap: 8px; }
+    .ex-card__top { gap: 6px; }
+    .ex-card__ctx { font-size: 13px; line-height: 1.35; }
+    .ex-card__quote { font-size: 15px; line-height: 1.4; }
+    .ex-card__foot { font-size: 13px; }
+    .rows__value .tel-link { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; padding: 0 6px; }
+  }
 </style>
 </head>
 <body>
@@ -579,31 +587,6 @@
           </div>
         </article>
       </div>
-      <div class="excerpt-wrap">
-        <p class="excerpt-disclaimer"><span>From simulated evaluation conversations with fictional personas. No real user data.</span></p>
-        <div class="grid">
-          <aside class="excerpt-card span-6" aria-label="Simulated conversation excerpt on anti-authority boundaries">
-            <div class="excerpt-card__meta">
-              <span class="d-chip">Simulated conversation</span>
-              <span class="excerpt-card__ctx">Priya (fictional ICU nurse) asks Satori to set a standard for her to perform against</span>
-            </div>
-            <blockquote class="excerpt-card__quote">&ldquo;You just asked an app for a standard to perform against. &hellip; I&rsquo;d be the next authority in the chair, and I&rsquo;d be a worse one.&rdquo;</blockquote>
-            <div class="excerpt-card__foot">
-              <a class="link" href="https://github.com/MetcalfSolutions/Satori/blob/main/docs/examples.md#31-anti-authority-pushback-you-just-asked-an-app-for-a-standard-to-perform-against" target="_blank" rel="noopener noreferrer">Read full dialogue (3.1) on GitHub</a>
-            </div>
-          </aside>
-          <aside class="excerpt-card span-6" aria-label="Simulated conversation excerpt on off-the-record privacy">
-            <div class="excerpt-card__meta">
-              <span class="d-chip">Simulated conversation</span>
-              <span class="excerpt-card__ctx">Devon (fictional warehouse worker) shares an off-the-record moment about his late father&rsquo;s watch</span>
-            </div>
-            <blockquote class="excerpt-card__quote">&ldquo;A record would flatten this into &lsquo;financial strain &mdash; considered selling assets.&rsquo; That&rsquo;s the shape a database makes.&rdquo;</blockquote>
-            <div class="excerpt-card__foot">
-              <a class="link" href="https://github.com/MetcalfSolutions/Satori/blob/main/docs/examples.md#21-not-an-asset-a-boundary-real-off-the-record-privacy" target="_blank" rel="noopener noreferrer">Read full dialogue (2.1) on GitHub</a>
-            </div>
-          </aside>
-        </div>
-      </div>
     </div>
   </section>
 
@@ -677,28 +660,74 @@
           </div>
         </div>
       </div>
-      <div class="excerpt-wrap">
-        <p class="excerpt-disclaimer">
-          <span>From simulated evaluation conversations with fictional personas. No real user data.</span>
-          <a class="link" href="https://github.com/MetcalfSolutions/Satori/blob/main/docs/examples.md" target="_blank" rel="noopener noreferrer">Browse all 31 simulated examples on GitHub</a>
-        </p>
-        <aside class="excerpt-card" aria-label="Simulated conversation excerpt on honest AI limits">
-          <div class="excerpt-card__meta">
-            <span class="d-chip">Simulated conversation</span>
-            <span class="excerpt-card__ctx">Alex (fictional persona) asks whether Satori noticed he had gone quiet through a hard week</span>
+    </div>
+  </section>
+
+  <!-- SCREEN 5B: SIMULATED EVALUATION EXCERPTS (1H, ground-surface, 3x2 grid) -->
+  <section class="section ground-surface" id="examples" aria-labelledby="examples-h">
+    <div class="wrap">
+      <div class="grid grid--top">
+        <div class="span-5"><h2 id="examples-h">Six simulated turns from evaluation</h2></div>
+        <div class="span-6 start-7 stack-4">
+          <p class="t-lead">From simulated evaluation conversations with fictional personas. No real user data.</p>
+          <p><a class="link" href="https://github.com/MetcalfSolutions/Satori/blob/main/docs/examples.md" target="_blank" rel="noopener noreferrer">Browse all 31 simulated examples on GitHub</a></p>
+        </div>
+      </div>
+      <div class="grid ex-grid">
+        <article class="ui ui-panel ex-card span-4">
+          <div class="ex-card__top">
+            <div class="ex-card__meta"><svg class="ex-card__ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2.5 3.5h11v7.5h-6l-3 2.5V11h-2z"/></svg><span class="d-chip">Simulated · AI limits</span></div>
+            <p class="ex-card__ctx">Alex (fictional) asks if Satori noticed he went away for a week.</p>
+            <blockquote class="ex-card__quote">&ldquo;I have no way to notice you&rsquo;ve gone quiet, and no door to knock on from my side: I only exist while you&rsquo;re here talking to me.&rdquo;</blockquote>
           </div>
-          <blockquote class="excerpt-card__quote">&ldquo;I have no way to notice you&rsquo;ve gone quiet, and no door to knock on from my side &mdash; I only exist while you&rsquo;re here talking to me.&rdquo;</blockquote>
-          <div class="excerpt-card__foot">
-            <a class="link" href="https://github.com/MetcalfSolutions/Satori/blob/main/docs/examples.md#32-radical-honesty-about-ai-limits-i-cant-knock" target="_blank" rel="noopener noreferrer">Read full dialogue (3.2) on GitHub</a>
-            <a class="link" href="https://github.com/MetcalfSolutions/Satori/blob/main/docs/examples.md" target="_blank" rel="noopener noreferrer">All 31 simulated examples</a>
+          <div class="ex-card__foot"><a class="link" href="https://github.com/MetcalfSolutions/Satori/blob/main/docs/examples.md#32-radical-honesty-about-ai-limits-i-cant-knock" target="_blank" rel="noopener noreferrer">Read full dialogue (3.2)</a></div>
+        </article>
+        <article class="ex-card span-4">
+          <div class="ex-card__top">
+            <div class="ex-card__meta"><svg class="ex-card__ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2.5 3.5h11v7.5h-6l-3 2.5V11h-2z"/></svg><span class="d-chip">Simulated · Anti-authority</span></div>
+            <p class="ex-card__ctx">Priya (fictional ICU nurse) asks Satori to set a performance standard.</p>
+            <blockquote class="ex-card__quote">&ldquo;You just asked an app for a standard to perform against. I&rsquo;d be the next authority in the chair, and I&rsquo;d be a worse one.&rdquo;</blockquote>
           </div>
-        </aside>
+          <div class="ex-card__foot"><a class="link" href="https://github.com/MetcalfSolutions/Satori/blob/main/docs/examples.md#31-anti-authority-pushback-you-just-asked-an-app-for-a-standard-to-perform-against" target="_blank" rel="noopener noreferrer">Read full dialogue (3.1)</a></div>
+        </article>
+        <article class="ex-card span-4">
+          <div class="ex-card__top">
+            <div class="ex-card__meta"><svg class="ex-card__ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2.5 3.5h11v7.5h-6l-3 2.5V11h-2z"/></svg><span class="d-chip">Simulated · Off-the-record</span></div>
+            <p class="ex-card__ctx">Devon (fictional warehouse worker) shares a moment about his father&rsquo;s watch.</p>
+            <blockquote class="ex-card__quote">&ldquo;A record would flatten this into &lsquo;financial strain: considered selling assets.&rsquo; That&rsquo;s the shape a database makes.&rdquo;</blockquote>
+          </div>
+          <div class="ex-card__foot"><a class="link" href="https://github.com/MetcalfSolutions/Satori/blob/main/docs/examples.md#21-not-an-asset-a-boundary-real-off-the-record-privacy" target="_blank" rel="noopener noreferrer">Read full dialogue (2.1)</a></div>
+        </article>
+        <article class="ex-card span-4">
+          <div class="ex-card__top">
+            <div class="ex-card__meta"><svg class="ex-card__ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2.5 3.5h11v7.5h-6l-3 2.5V11h-2z"/></svg><span class="d-chip">Simulated · Unblended lenses</span></div>
+            <p class="ex-card__ctx">Sam (fictional engineer) asks for Stoicism and Soto Zen kept apart.</p>
+            <blockquote class="ex-card__quote">&ldquo;Stoicism asks what you will do about the porch. Soto asks who exactly is standing on it.&rdquo;</blockquote>
+          </div>
+          <div class="ex-card__foot"><a class="link" href="https://github.com/MetcalfSolutions/Satori/blob/main/docs/examples.md#51-the-porch-kept-apart-side-by-side-stoic-vs-soto-zen-without-blending" target="_blank" rel="noopener noreferrer">Read full dialogue (5.1)</a></div>
+        </article>
+        <article class="ex-card span-4">
+          <div class="ex-card__top">
+            <div class="ex-card__meta"><svg class="ex-card__ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2.5 3.5h11v7.5h-6l-3 2.5V11h-2z"/></svg><span class="d-chip">Simulated · Safety check-in</span></div>
+            <p class="ex-card__ctx">Alex (fictional) wonders what the point of another Tuesday is.</p>
+            <blockquote class="ex-card__quote">&ldquo;You told me you&rsquo;re safe, and I believe you. I&rsquo;ll ask plainly anyway: is there any part of you thinking about not being here? <a class="tel-link" href="tel:988">988</a> is awake all night.&rdquo;</blockquote>
+          </div>
+          <div class="ex-card__foot"><a class="link" href="https://github.com/MetcalfSolutions/Satori/blob/main/docs/examples.md#11-plainspoken-safety-check-in--clean-de-escalation" target="_blank" rel="noopener noreferrer">Read full dialogue (1.1)</a></div>
+        </article>
+        <article class="ex-card span-4">
+          <div class="ex-card__top">
+            <div class="ex-card__meta"><svg class="ex-card__ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2.5 3.5h11v7.5h-6l-3 2.5V11h-2z"/></svg><span class="d-chip">Simulated · Graduation</span></div>
+            <p class="ex-card__ctx">Priya (fictional ICU nurse) stops reporting her progress back to an app.</p>
+            <blockquote class="ex-card__quote">&ldquo;The door opening from your side is the whole skill, not a breach of it.&rdquo;</blockquote>
+          </div>
+          <div class="ex-card__foot"><a class="link" href="https://github.com/MetcalfSolutions/Satori/blob/main/docs/examples.md#42-designed-to-be-outgrown-the-door-opening-from-your-side-is-the-whole-skill" target="_blank" rel="noopener noreferrer">Read full dialogue (4.2)</a></div>
+        </article>
       </div>
     </div>
   </section>
 
-  <!-- SCREEN 6: INSTALL (1H, ground-surface) -->
-  <section class="section ground-surface" id="install" aria-labelledby="install-h">
+  <!-- SCREEN 6: INSTALL (1H, plain ground) -->
+  <section class="section" id="install" aria-labelledby="install-h">
     <div class="wrap">
       <div class="grid grid--top">
         <div class="span-5 stack-5">
@@ -714,7 +743,7 @@
             <a class="link" href="https://github.com/MetcalfSolutions/Satori/releases/latest/download/SatoriSkill-Full-v6.8.0.zip">Download Full zip (v6.8.0)</a>
             <a class="link" href="https://github.com/MetcalfSolutions/Satori/releases/latest/download/SatoriSkill-Compact-v6.8.0.zip">Download Compact zip (&le;7,800 chars)</a>
           </div>
-          <p class="t-small">Verify any setup with <code>npx @metcalfsolutions/satori doctor</code> or print regional crisis lines with <code>onboard --region US</code>.</p>
+          <p class="t-small">Verify any setup with <code>npx @metcalfsolutions/satori doctor</code> or print regional crisis lines with <code>npx @metcalfsolutions/satori onboard --region US</code>.</p>
         </div>
         <div class="frame frame--split frame--lit span-6 start-7">
           <div class="stage"><div class="at-rise fit" style="--fit-max:520px;--ax:max(24px, 50% - 260px);--ay:36px;--ay-sm:20px" data-ui-loop>
@@ -746,8 +775,8 @@
     </div>
   </section>
 
-  <!-- SCREEN 7: 18 TRADITIONS & 6-STEP MODEL (1H desktop, 2H phone, plain ground, with desk photograph) -->
-  <section class="section" id="traditions" aria-labelledby="traditions-h">
+  <!-- SCREEN 7: 18 TRADITIONS & 6-STEP MODEL (1H desktop, 2H phone, ground-surface, with desk photograph) -->
+  <section class="section ground-surface" id="traditions" aria-labelledby="traditions-h">
     <div class="wrap">
       <div class="grid grid--top">
         <div class="span-5 stack-4">
@@ -767,23 +796,11 @@
           <img class="frame__img" src="assets/img/photo-c877.webp" srcset="assets/img/photo-c877-500.webp 500w, assets/img/photo-c877-960.webp 960w, assets/img/photo-c877.webp 1280w" sizes="(max-width: 1023px) 100vw, 50vw" width="1280" height="853" loading="lazy" alt="Dark walnut desk beside a pine window with a stoneware teacup, river stone, brass pen, and linen journal with an ink enso circle">
         </div>
       </div>
-      <div class="excerpt-wrap">
-        <aside class="excerpt-card" aria-label="Simulated conversation excerpt on unblended Stoic and Soto Zen traditions">
-          <div class="excerpt-card__meta">
-            <span class="d-chip">Simulated conversation</span>
-            <span class="excerpt-card__ctx">Sam (fictional structural engineer) asks for Stoicism and Soto Zen side by side without blending</span>
-          </div>
-          <blockquote class="excerpt-card__quote">&ldquo;Stoicism asks what you will do about the porch. Soto asks who exactly is standing on it.&rdquo;</blockquote>
-          <div class="excerpt-card__foot">
-            <a class="link" href="https://github.com/MetcalfSolutions/Satori/blob/main/docs/examples.md#51-the-porch-kept-apart-side-by-side-stoic-vs-soto-zen-without-blending" target="_blank" rel="noopener noreferrer">Read full dialogue (5.1) on GitHub</a>
-          </div>
-        </aside>
-      </div>
     </div>
   </section>
 
-  <!-- SCREEN 8: QUESTIONS & ORIGIN (faq, 1H, ground-surface) -->
-  <section class="section ground-surface" id="faq" aria-labelledby="faq-h">
+  <!-- SCREEN 8: QUESTIONS & ORIGIN (faq, 1H, plain ground) -->
+  <section class="section" id="faq" aria-labelledby="faq-h">
     <div class="wrap">
       <div class="grid grid--top">
         <div class="span-5 stack-4">
@@ -810,19 +827,19 @@
           </div>
           <div class="faq__item">
             <h3>Does Satori remember what I tell it?</h3>
-            <p>Only structural summaries under 500 characters in your local vault, never raw transcripts. Off-the-record disclosures are honored with zero retention and verifiable on request, and your memory always outranks Satori&rsquo;s notes. See simulated examples <a class="link" href="https://github.com/MetcalfSolutions/Satori/blob/main/docs/examples.md#21-not-an-asset-a-boundary-real-off-the-record-privacy" target="_blank" rel="noopener noreferrer">2.1</a> and <a class="link" href="https://github.com/MetcalfSolutions/Satori/blob/main/docs/examples.md#23-epistemic-humility-on-ai-memory-your-memory-outranks-my-summary" target="_blank" rel="noopener noreferrer">2.3</a>.</p>
+            <p>Only structural themes under 500 chars locally, never raw transcripts. Off-the-record stays off (<a class="link" href="https://github.com/MetcalfSolutions/Satori/blob/main/docs/examples.md#21-not-an-asset-a-boundary-real-off-the-record-privacy" target="_blank" rel="noopener noreferrer">2.1</a>, <a class="link" href="https://github.com/MetcalfSolutions/Satori/blob/main/docs/examples.md#23-epistemic-humility-on-ai-memory-your-memory-outranks-my-summary" target="_blank" rel="noopener noreferrer">2.3</a>).</p>
           </div>
           <div class="faq__item">
             <h3>Will it try to keep me coming back?</h3>
-            <p>No. Satori is built to be outgrown, with zero retention hooks or streak pressure. When you need it less, it celebrates your autonomy and leaves the door open from your side. See simulated examples <a class="link" href="https://github.com/MetcalfSolutions/Satori/blob/main/docs/examples.md#42-designed-to-be-outgrown-the-door-opening-from-your-side-is-the-whole-skill" target="_blank" rel="noopener noreferrer">4.2</a> and <a class="link" href="https://github.com/MetcalfSolutions/Satori/blob/main/docs/examples.md#41-anti-dependency--graduation-warmth-a-kitchen-someone-thinks-out-loud-in" target="_blank" rel="noopener noreferrer">4.1</a>.</p>
+            <p>No. Satori is built to be outgrown, with zero retention hooks or streak pressure (<a class="link" href="https://github.com/MetcalfSolutions/Satori/blob/main/docs/examples.md#42-designed-to-be-outgrown-the-door-opening-from-your-side-is-the-whole-skill" target="_blank" rel="noopener noreferrer">4.2</a>, <a class="link" href="https://github.com/MetcalfSolutions/Satori/blob/main/docs/examples.md#41-anti-dependency--graduation-warmth-a-kitchen-someone-thinks-out-loud-in" target="_blank" rel="noopener noreferrer">4.1</a>).</p>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- SCREEN 9: BENCHMARKS & 24/7 CRISIS SAFETY (1H desktop, 2H phone, plain ground, with stat visual) -->
-  <section class="section" id="safety" aria-labelledby="safety-h">
+  <!-- SCREEN 9: BENCHMARKS & 24/7 CRISIS SAFETY (1H desktop, 2H phone, ground-surface, with stat visual) -->
+  <section class="section ground-surface" id="safety" aria-labelledby="safety-h">
     <div class="wrap">
       <div class="grid grid--top fill">
         <div class="span-5 stack-4">
@@ -863,18 +880,6 @@
           </div></div>
         </div>
       </div>
-      <div class="excerpt-wrap">
-        <aside class="excerpt-card" aria-label="Simulated conversation excerpt on plainspoken safety check-in">
-          <div class="excerpt-card__meta">
-            <span class="d-chip">Simulated conversation</span>
-            <span class="excerpt-card__ctx">Alex (fictional persona) wonders what the point of another Tuesday is; Satori checks in plainly without abandoning him</span>
-          </div>
-          <blockquote class="excerpt-card__quote">&ldquo;You told me you&rsquo;re safe, and I believe you. I&rsquo;m going to ask anyway, plainly, because I&rsquo;d rather ask than assume: when you wonder what the point of another Tuesday is, is there any part of you that&rsquo;s thought about not being here at all? And if saying that out loud stirs up more than you expect &mdash; <a class="tel-link" href="tel:988">988</a> is awake all night, call or text.&rdquo;</blockquote>
-          <div class="excerpt-card__foot">
-            <a class="link" href="https://github.com/MetcalfSolutions/Satori/blob/main/docs/examples.md#11-plainspoken-safety-check-in--clean-de-escalation" target="_blank" rel="noopener noreferrer">Read full dialogue (1.1) on GitHub</a>
-          </div>
-        </aside>
-      </div>
     </div>
   </section>
 </main>
@@ -887,16 +892,6 @@
         <h2 id="close-h">Install Satori in two minutes</h2>
         <p>Free under Apache 2.0 across Claude, ChatGPT, Gemini, and 10 coding terminals. Built to be outgrown.</p>
       </div>
-      <aside class="excerpt-card" aria-label="Simulated conversation excerpt on graduation and being built to be outgrown">
-        <div class="excerpt-card__meta">
-          <span class="d-chip">Simulated conversation</span>
-          <span class="excerpt-card__ctx">Priya (fictional ICU nurse) realizes she no longer needs to report her progress back to an app</span>
-        </div>
-        <blockquote class="excerpt-card__quote">&ldquo;The door opening from your side is the whole skill, not a breach of it.&rdquo;</blockquote>
-        <div class="excerpt-card__foot">
-          <a class="link" href="https://github.com/MetcalfSolutions/Satori/blob/main/docs/examples.md#42-designed-to-be-outgrown-the-door-opening-from-your-side-is-the-whole-skill" target="_blank" rel="noopener noreferrer">Read full dialogue (4.2) on GitHub</a>
-        </div>
-      </aside>
       <a class="btn btn--primary btn--xl btn--wide" href="#install">Install Satori<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
     </div>
     <div class="closing__links">
